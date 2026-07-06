@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foods</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/fonts.css">
+</head>
+<body class="page">
+
+    <header class="header">
+        <h1 class="header__logo">Foods</h1>
+    </header>
+
+    <nav class="navbar" aria-label="Main navigation">
+        <ul class="navbar__list">
+            <li class="navbar__item">
+                <a class="navbar__link" href="#home" aria-label="Home">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-house-icon lucide-house"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+                    <span class="navbar__text">Home</span>
+                </a>
+            </li>
+            <li class="navbar__item">
+                <a class="navbar__link" href="#about" aria-label="About">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-badge-info-icon lucide-badge-info"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><line x1="12" x2="12" y1="16" y2="12"/><line x1="12" x2="12.01" y1="8" y2="8"/></svg>
+                    <span class="navbar__text">About</span>
+                </a>
+            </li>
+            <li class="navbar__item">
+                <a class="navbar__link" href="#menu" aria-label="Menu">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-utensils-crossed-icon lucide-utensils-crossed"><path d="m16 2-2.3 2.3a3 3 0 0 0 0 4.2l1.8 1.8a3 3 0 0 0 4.2 0L22 8"/><path d="M15 15 3.3 3.3a4.2 4.2 0 0 0 0 6l7.3 7.3c.7.7 2 .7 2.8 0L15 15Zm0 0 7 7"/><path d="m2.1 21.8 6.4-6.3"/><path d="m19 5-7 7"/></svg>
+                    <span class="navbar__text">Menu</span>
+                </a>
+            </li>
+            <li class="navbar__item">
+                <a class="navbar__link" href="#service" aria-label="Service">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-shopping-bag-icon lucide-shopping-bag"><path d="M16 10a4 4 0 0 1-8 0"/><path d="M3.103 6.034h17.794"/><path d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z"/></svg>
+                    <span class="navbar__text">Service</span>
+                </a>
+            </li>
+            <li class="navbar__item">
+                <a class="navbar__link" href="#contact" aria-label="Contact">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-phone-icon lucide-phone"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg>
+                    <span class="navbar__text">Contact</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <section id="home" class="home">
+        <div class="home__content">
+            <p class="home__eyebrow">Full Website</p>
+            <h2 class="home__title">Foods the most precious thing</h2>
+            <a class="button" href="#menu">Today's Menu</a>
+        </div>
+
+        <div class="home__image">
+            <img src="images/home.png" alt="Plate with hamburger and fries">
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="about__image">
+            <img src="images/about.png" alt="Plate with fresh food ingredients">
+        </div>
+
+        <div class="about__content">
+            <p class="about__eyebrow">About Us</p>
+            <h2 class="about__title">We speak the good food language</h2>
+            <p class="about__description">
+                We prepare tasty food with fresh ingredients, simple service and a flavor made to enjoy every day.
+            </p>
+            <a class="button" href="#service">Learn More</a>
+        </div>
+    </section>
+
+    <section id="menu" class="menu">
+        <div class="menu__header">
+            <p class="menu__eyebrow">Food Menu</p>
+            <h2 class="menu__title">Fresh taste and great price</h2>
+        </div>
+
+        <div class="menu__grid">
+            <article class="menu__card">
+                <img src="images/food1.png" alt="Chicken burger" class="menu__image">
+                <h3 class="menu__name">Chicken Burger</h3>
+                <p class="menu__description">Tasty Food</p>
+                <p class="menu__price">$11.00</p>
+            </article>
+
+            <article class="menu__card">
+                <img src="images/food2.png" alt="Special beef burger" class="menu__image">
+                <h3 class="menu__name">Special Beef Burger</h3>
+                <p class="menu__description">Tasty Food</p>
+                <p class="menu__price">$11.00</p>
+            </article>
+
+            <article class="menu__card">
+                <img src="images/food3.png" alt="Chicken fry pack" class="menu__image">
+                <h3 class="menu__name">Chicken Fry Pack</h3>
+                <p class="menu__description">Tasty Food</p>
+                <p class="menu__price">$11.00</p>
+            </article>
+        </div>
+    </section>
+
+    <section id="service" class="service">
+        <div class="service__header">
+            <p class="service__eyebrow">Services</p>
+            <h2 class="service__title">We provide best food services</h2>
+        </div>
+
+        <div class="service__grid">
+            <article class="service__card">
+                <img src="images/s1.png" alt="Person placing an online food order" class="service__image">
+                <h3 class="service__name">Order</h3>
+                <p class="service__description">Choose your favorite food and place your order in a simple way.</p>
+            </article>
+
+            <article class="service__card">
+                <img src="images/s2.png" alt="Food delivery scooter on the road" class="service__image">
+                <h3 class="service__name">Shipping</h3>
+                <p class="service__description">We prepare and send your food with care so it arrives fresh.</p>
+            </article>
+
+            <article class="service__card">
+                <img src="images/s3.png" alt="Food package delivered to a customer" class="service__image">
+                <h3 class="service__name">Delivered</h3>
+                <p class="service__description">Enjoy your order at home with fast delivery and great flavor.</p>
+            </article>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="contact__content">
+            <h2 class="contact__title">We make quality food every day</h2>
+            <p class="contact__description">
+                Ready to enjoy fresh and tasty food? Contact us and let us prepare something special for you.
+            </p>
+            <a class="button" href="tel:+123456789">Contact Us</a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer__contact">
+            <h2 class="footer__title">Contact us</h2>
+
+            <ul class="footer__social-list">
+                <li>
+                    <a class="footer__social-link" href="#" aria-label="Instagram">
+                        <img src="images/IG.png" alt="">
+                    </a>
+                </li>
+                <li>
+                    <a class="footer__social-link" href="#" aria-label="Facebook">
+                        <img src="images/FB.png" alt="">
+                    </a>
+                </li>
+                <li>
+                    <a class="footer__social-link" href="#" aria-label="WhatsApp">
+                        <img src="images/WA.png" alt="">
+                    </a>
+                </li>
+                <li>
+                    <a class="footer__social-link" href="#" aria-label="TikTok">
+                        <img src="images/TT.png" alt="">
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </footer>
+
+    <a class="whatsapp-button" href="https://wa.me/123456789" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
+        <img src="images/WA.png" alt="">
+    </a>
+</body>
+</html>
